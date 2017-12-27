@@ -245,7 +245,9 @@ Looking at a [tutorial]( https://www.bios-mods.com/forum/Thread-Extracting-boot-
 1. Search with UEFITool the GUID in the latest modified BIOS image: 6F0CF054-AE6A-418C-A7CE-3C7A7CD74EC0
 
  Found the result GUID pattern "6F0CF054-AE6A-418C-A7CE-3C7A7CD74EC0" as "54F00C6F6AAE8C41A7CE3C7A7CD74EC0" in 6F0CF054-AE6A-418C-A7CE-3C7A7CD74EC0 at header-offset 0h
+
 2. After expanding that scrolling to the bottom there are files with subtype "Freeform". In total 9 files.
+
 3. Opening one of them I can access other 2 sublevels:
 
   0F85BFDB-B54B-4C5E-85E6-6A9419F814F6 File of subtype "Freeform"
@@ -254,9 +256,9 @@ Looking at a [tutorial]( https://www.bios-mods.com/forum/Thread-Extracting-boot-
 
   Raw section Section of subtype "raw"
 
-3. With right click on the raw section and choosing the option "Extract body..." it save a ".raw" file that is a ".tga" file (Truevision Graphics X File).
+4. With right click on the raw section and choosing the option "Extract body..." it save a ".raw" file that is a ".tga" file (Truevision Graphics X File).
 And the preview show exactly the logo that I want to change. The 9 files show all the same but with different sizes. Probably the same BIOS section is used in many different machine with different panel resolution.
-4. The image to modify has a resolution of 768x432
-5. The image can be modified using Gimp
-6. Once modified the image must be re-added to the BIOS file using the UEFITool and replacing the body with the modified image.
-7. The BIOS can be flashed again and this time new logo will appear at boot
+5. The image to modify has a resolution of 768x432
+6. The image can be modified using Gimp
+7. Once modified the image must be re-added to the BIOS file using the UEFITool and replacing the body with the modified image.
+8. The BIOS can be flashed again and this time new logo will appear at boot
