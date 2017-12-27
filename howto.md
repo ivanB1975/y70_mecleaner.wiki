@@ -250,11 +250,11 @@ Looking at a [tutorial]( https://www.bios-mods.com/forum/Thread-Extracting-boot-
 
 3. Opening one of them I can access other 2 sublevels:
 
-  0F85BFDB-B54B-4C5E-85E6-6A9419F814F6 File of subtype "Freeform"
+       0F85BFDB-B54B-4C5E-85E6-6A9419F814F6 File of subtype "Freeform"
 
-  FC1BCDB0-7D31-49AA-936A-A4600D9DD083 Section subtype "GUID defined"
+           FC1BCDB0-7D31-49AA-936A-A4600D9DD083 Section subtype "GUID defined"
 
-  Raw section Section of subtype "raw"
+               Raw section Section of subtype "raw"
 
 4. With right click on the raw section and choosing the option "Extract body..." it save a ".raw" file that is a ".tga" file (Truevision Graphics X File).
 And the preview show exactly the logo that I want to change. The 9 files show all the same but with different sizes. Probably the same BIOS section is used in many different machine with different panel resolution.
