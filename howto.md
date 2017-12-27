@@ -244,7 +244,9 @@ Looking at a [tutorial]( https://www.bios-mods.com/forum/Thread-Extracting-boot-
 
 1. Search with UEFITool the GUID in the latest modified BIOS image: 6F0CF054-AE6A-418C-A7CE-3C7A7CD74EC0
 
- Found the result GUID pattern "6F0CF054-AE6A-418C-A7CE-3C7A7CD74EC0" as "54F00C6F6AAE8C41A7CE3C7A7CD74EC0" in 6F0CF054-AE6A-418C-A7CE-3C7A7CD74EC0 at header-offset 0h
+ Found the result GUID pattern "6F0CF054-AE6A-418C-A7CE-3C7A7CD74EC0" as "54F00C6F6AAE8C41A7CE3C7A7CD74EC0" in 
+
+     6F0CF054-AE6A-418C-A7CE-3C7A7CD74EC0 at header-offset 0h
 
 2. After expanding that scrolling to the bottom there are files with subtype "Freeform". In total 9 files.
 
