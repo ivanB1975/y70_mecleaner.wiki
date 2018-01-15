@@ -64,17 +64,13 @@ To install and patch the intelmetool to be able to detect the intel bootguard he
     $ git clone --depth=1 http://review.coreboot.org/p/coreboot
     $ cd coreboot/util/intelmetool/
 
-The intelmetool must be patched with the command:
-
-    $ git fetch https://review.coreboot.org/coreboot refs/changes/28/16328/21 && git cherry-pick FETCH_HEAD
-
-and compiled with:
+The intelmetool must be compiled with the command:
 
     $ make (compile it)
     # modprobe msr (load the module)
     # ./intelmetool -b (run the command)
 
-After assessing that the intel bootguard is not a problem the intelmetool can be de-patched and recompiled. [Here](https://github.com/corna/me_cleaner/wiki/Intel-Boot-Guard) are all the information needed.
+[Here](https://github.com/corna/me_cleaner/wiki/Intel-Boot-Guard) are all the information needed.
 
 ## Opening the laptop
 
