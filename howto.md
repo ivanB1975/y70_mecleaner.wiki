@@ -203,3 +203,6 @@ The empty result is a good test. The final check is using the intelmetool from t
 
 The test shows that the ME boot is stopped at the BUP phase (Bring UP hardware) and that the ME has a broken implementation. The Operation mode is normal and in fact the system is stable and doesn't switch off after 30 minutes. The ME is functionally disabled on the Y70-70.
 
+## Improvements for the OEM Lenovo Bios
+
+Since the original BIOS is untouched I created an additional page that describes how to eliminate the white list from the bios and how to change the BIOS logo visible at boot. Here the [page](https://github.com/ivanB1975/y70_mecleaner/wiki/Improvements-for-the-Lenovo-OEM-bios).
