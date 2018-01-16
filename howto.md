@@ -42,6 +42,11 @@ This is all what is needed regarding the hardware. Here a list of the software n
 
 I assume that the reader knows how to connect to the banana pro via ssh using another computer, or in case no other computers are available to use an external monitor, a keyboard and a mouse to be able to interact with the banana pro.
 
+Note that starting from Debian/Raspbian Stretch, flashrom is available in the [repos](https://packages.debian.org/search?keywords=flashrom&searchon=names&suite=all&section=all&sourceid=mozilla-search), so you the command to install it is:
+
+    $ apt-get install flashrom
+
+In case the version of rasbian/bananian is older here the steps to follow.
 This [guide](https://github.com/bibanon/Coreboot-ThinkPads/wiki/Hardware-Flashing-with-Raspberry-Pi) can be followed but there are some differences between the hardware of the banana pro and Raspberry pi. Here the commands used to install flashrom on the banana pro:
 
     $ sudo apt-get install build-essential pciutils usbutils libpci-dev libusb-dev libusb-1.0-0 libusb-1.0-0-dev libftdi1 libftdi-dev zlib1g-dev subversion
